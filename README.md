@@ -3,7 +3,7 @@ Aplicação C# para efetuar diversos tipos de cálculos.
 
 Desenvolvida no *âmbito* da ação de formação **"Introdução ao Git e GitHub"**.
 
-![Aplicação Cálculos] (\calculos\aplicacao-calculos.png)
+![Aplicação Cálculos] (aplicacao-calculos.png)
 
 ## Operações suportadas
 
