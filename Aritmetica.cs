@@ -24,5 +24,11 @@ namespace Calculos
         public static int Subtrair(int x, int y)
         { return x - y; }
 
+        /// <summary>
+        /// Operação Multiplicação.
+        /// </summary>
+        /// <returns>Retorna a multiplicação de dois números.</returns>
+        public static int Multiplicar(int x, int y)
+        { return x * y; }
     }
 }
