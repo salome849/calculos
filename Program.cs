@@ -21,6 +21,12 @@ namespace Calculos
             Console.WriteLine($"36º Celsius = {t1}º Fahrenheit");
             Console.WriteLine($"100º Fahrenheit = {t2}º Celsius");
 
+            double t3 = Conversoes.ConverterDistancias(Conversoes.ConversaoDistancia.MetrosMilhas, 100);
+            double t4 = Conversoes.ConverterDistancias(Conversoes.ConversaoDistancia.MilhasMetros, 1);
+
+            Console.WriteLine($"100 Metros = {t3} Milhas");
+            Console.WriteLine($"1 Milhas = {t4} Metros");
+
             Console.ReadKey();
         }
     }
